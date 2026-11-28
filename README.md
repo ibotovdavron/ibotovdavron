@@ -1,80 +1,75 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f59b,100:0ea5e9&height=180&section=header&text=Assalomu%20alaykum!%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
-
-<a href="https://sufiollohyor.uz">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F59B&center=true&vCenter=true&width=640&lines=So‘fi+Ollohyor+o‘quv+markazi;Ta’lim+%2B+texnologiya+%3D+kelajak;Amaliy+darslar+%7C+Bilim+o‘yinlari+%7C+Reyting;Milliy+sertifikat+simulyatori" alt="Typing SVG" />
-</a>
-
-<p>
-  <a href="https://sufiollohyor.uz"><img src="https://img.shields.io/badge/🌐_Sayt-sufiollohyor.uz-00f59b?style=for-the-badge" /></a>
-  <a href="https://t.me/sufi_ollohyor_uquv_markaz"><img src="https://img.shields.io/badge/Telegram-Kanal-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-  <a href="https://www.instagram.com/sufiollohyor/"><img src="https://img.shields.io/badge/Instagram-sufiollohyor-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=ibotovdavron&label=Profil+ko‘rishlar&color=00f59b&style=flat" />
+<img src="assets/banner.svg" width="100%" alt="Assalomu alaykum, men Davron"/>
 
 </div>
 
----
-
-## 🧑‍💼 Men haqimda
-
-- 🏫 **So‘fi Ollohyor o‘quv markazi** asoschisi va rahbari (Oltinsoy tumani)
-- 🌐 Markazning raqamli platformasi: **[sufiollohyor.uz](https://sufiollohyor.uz)**
-- 🎯 Maqsad: har bir o‘quvchiga zamonaviy, qiziqarli va natijali ta’lim berish
-- ⚡ Qiziqishlarim: ta’lim texnologiyalari, matematika, veb-dasturlash
-
-## 🚀 Loyihalarim
-
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="34%" align="center" valign="middle">
 
-### 🌐 [So‘fi Ollohyor platformasi](https://github.com/ibotovdavron/Sufiollohyor-)
-O‘quv markazining to‘liq veb-platformasi:
-- 🧪 **Amaliy darslar** — 5–11-sinf, 1000+ jonli tajriba
-- 🎮 **Bilim o‘yinlari** — Zakovat, shaxmat, labirint, ferma
-- 📜 **Milliy sertifikat simulyatori** — 45 topshiriq, 150 daqiqa
-- 🎯 **Doskaga kim chiqadi?** — kamera bilan tasodifiy tanlov
-- 🏆 Reyting, musobaqalar, sovg‘alar do‘koni
+<img src="assets/avatar.png" width="230" alt="Davron"/>
+
+<br/>
+
+<a href="https://sufiollohyor.uz"><img src="https://img.shields.io/badge/sufiollohyor.uz-0d1117?style=flat-square&logo=googlechrome&logoColor=00f59b" /></a>
+<a href="https://t.me/sufi_ollohyor_uquv_markaz"><img src="https://img.shields.io/badge/Telegram-0d1117?style=flat-square&logo=telegram&logoColor=26A5E4" /></a>
+<a href="https://www.instagram.com/sufiollohyor/"><img src="https://img.shields.io/badge/Instagram-0d1117?style=flat-square&logo=instagram&logoColor=E4405F" /></a>
 
 </td>
-<td width="50%" valign="top">
+<td width="66%" valign="middle">
 
-### 🖊️ Elektron doska
-- Barmoq bilan yozish, 3D shakllar
-- Jonli efir va dars yozuvi
-- O‘quvchilar mikrofonini boshqarish
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00F59B&vCenter=true&width=520&lines=Ta’limni+raqamli+qilaman+%F0%9F%9A%80;1000%2B+jonli+tajriba+%E2%80%94+5%E2%80%9311-sinf;Milliy+sertifikat+simulyatori;Bilim+o‘yinlari+%2B+reyting" alt="typing" />
 
-### 🤔 “Nega? Nimaga? Qanday?”
-Jonli tajribalar to‘garagi — fizika, kimyo, biologiya, matematika, tarix
+```js
+const davron = {
+  rol:        "So‘fi Ollohyor o‘quv markazi asoschisi",
+  joylashuv:  "Oltinsoy, O‘zbekiston 🇺🇿",
+  yonalish:   ["EdTech", "Veb-platformalar", "Matematika"],
+  hozir:      "sufiollohyor.uz platformasini rivojlantiryapman",
+  shior:      "Bilim — eng foydali sarmoya",
+};
+```
 
 </td>
 </tr>
 </table>
 
-## 🛠️ Texnologiyalar
+### 🚀 Asosiy loyiha — [sufiollohyor.uz](https://sufiollohyor.uz)
+
+<table>
+<tr>
+<td align="center" width="25%">🧪<br/><b>Amaliy darslar</b><br/><sub>5–11-sinf · jonli tajribalar</sub></td>
+<td align="center" width="25%">📜<br/><b>Sertifikat simulyatori</b><br/><sub>45 topshiriq · 150 daqiqa</sub></td>
+<td align="center" width="25%">🎮<br/><b>Bilim o‘yinlari</b><br/><sub>Zakovat · shaxmat · ferma</sub></td>
+<td align="center" width="25%">🎯<br/><b>Doskaga kim chiqadi?</b><br/><sub>kamera + sun’iy intellekt</sub></td>
+</tr>
+<tr>
+<td align="center">🖊️<br/><b>Elektron doska</b><br/><sub>jonli efir · 3D shakllar</sub></td>
+<td align="center">🏆<br/><b>Reyting va musobaqalar</b><br/><sub>turnirlar · g‘oliblar</sub></td>
+<td align="center">🎁<br/><b>Sovg‘alar do‘koni</b><br/><sub>faollik uchun mukofot</sub></td>
+<td align="center">🤔<br/><b>“Nega? Nimaga? Qanday?”</b><br/><sub>tajribalar to‘garagi</sub></td>
+</tr>
+</table>
+
+<p align="right"><a href="https://github.com/ibotovdavron/Sufiollohyor-">📂 Repozitoriyani ko‘rish →</a></p>
+
+### 🛠️ Texnologiyalar
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,supabase,postgres,threejs,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,supabase,postgres,threejs,git,github,vscode&perline=9" />
 </p>
 
-## 📊 GitHub statistikasi
+### 📊 Faollik
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ibotovdavron&show_icons=true&theme=tokyonight&hide_border=true&locale=uz&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ibotovdavron&layout=compact&theme=tokyonight&hide_border=true&locale=uz" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ibotovdavron&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ibotovdavron&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=00f59b&icon_color=22d3ee&text_color=c9d1d9&ring_color=00f59b&locale=uz" />
+  <img height="165" src="https://streak-stats.demolab.com?user=ibotovdavron&hide_border=true&background=0d1117&ring=00f59b&fire=22d3ee&currStreakLabel=00f59b&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ibotovdavron&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ibotovdavron&bg_color=0d1117&color=c9d1d9&line=00f59b&point=22d3ee&area=true&area_color=00f59b&hide_border=true" />
 </p>
-
-## 🐍 Hissa ilon
 
 <p align="center">
   <picture>
@@ -83,10 +78,6 @@ Jonli tajribalar to‘garagi — fizika, kimyo, biologiya, matematika, tarix
   </picture>
 </p>
 
-<div align="center">
-
-> *“Bilim — eng foydali sarmoya.”*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:00f59b&height=100&section=footer" width="100%"/>
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ibotovdavron&label=profil+ko‘rishlar&color=00f59b&style=flat-square" />
+</p>
