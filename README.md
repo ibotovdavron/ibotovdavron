@@ -19,7 +19,7 @@
 </td>
 <td width="66%" valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00F59B&vCenter=true&width=520&lines=Ta’limni+raqamli+qilaman+%F0%9F%9A%80;1000%2B+jonli+tajriba+%E2%80%94+5%E2%80%9311-sinf;Milliy+sertifikat+simulyatori;Bilim+o‘yinlari+%2B+reyting" alt="typing" />
+<img src="assets/typing.svg" alt="Ta’limni raqamli qilaman" />
 
 ```js
 const davron = {
@@ -67,9 +67,6 @@ const davron = {
   <img height="165" src="https://streak-stats.demolab.com?user=ibotovdavron&hide_border=true&background=0d1117&ring=00f59b&fire=22d3ee&currStreakLabel=00f59b&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" />
 </p>
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ibotovdavron&bg_color=0d1117&color=c9d1d9&line=00f59b&point=22d3ee&area=true&area_color=00f59b&hide_border=true" />
-</p>
 
 <p align="center">
   <picture>
